@@ -14,6 +14,7 @@ Joguinho 3D de Fórmula 1 no circuito de Interlagos. Roda em qualquer navegador,
 | Q | Som do motor |
 | T | Som da torcida |
 | H | Holograma da melhor volta |
+| V | Trocar a cor do carro (vermelho, azul, branco, roxo, amarelo, verde) |
 | R | Voltar pra pista |
 | G | Voltar pra largada |
 
