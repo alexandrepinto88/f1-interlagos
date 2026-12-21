@@ -2,7 +2,7 @@
 
 Joguinho 3D de Fórmula 1 no circuito de Interlagos. Roda em qualquer navegador, sem instalar nada.
 
-**Para jogar:** baixe o arquivo `index.html` e abra com dois cliques.
+**Para jogar:** https://alexandrepinto88.github.io/f1-interlagos/ (melhor no computador)
 
 | Tecla | O que faz |
 |---|---|
@@ -10,6 +10,7 @@ Joguinho 3D de Fórmula 1 no circuito de Interlagos. Roda em qualquer navegador,
 | C | Visão do piloto |
 | F | Automático (anda sozinho) |
 | E | Dar tchau |
+| B | Box: pit stop com troca dos 4 pneus |
 | Q | Som do motor |
 | T | Som da torcida |
 | H | Holograma da melhor volta |
